@@ -21,7 +21,7 @@
 ---
 
 ### about
-I am a 17 year old aspiring dev, currently in computer science (L1), based in France. 
+I am a 18 year old aspiring dev, currently in computer science (L1), based in France. 
 I have a passion for everything tech-related, from software (such as web development(html, js),
 and programming (in python, lua, and in the process of learning c)) 
 to hardware (such as arduino projects, or building my own pc). 
