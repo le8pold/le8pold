@@ -25,6 +25,7 @@ Hi i like tech and code
 I use fedora btw 
 
 ---
+### Shtuff ive done :
 
 - Developed custom projects using C and Lua.
 
