@@ -25,7 +25,7 @@ Hi i like tech and code
 I use fedora btw 
 
 ---
-### Shtuff ive done :
+### shtuff ive done :
 
 - Developed custom projects using C and Lua.
 
@@ -39,7 +39,7 @@ I use fedora btw
 
 ---
 
-**Languages and Tools**
+### Languages and Tools
 
 <p align="left">
   <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white" alt="C" />
